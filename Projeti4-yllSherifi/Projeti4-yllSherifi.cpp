@@ -37,7 +37,7 @@ student::student() {
         cin >> nota[i];
         if (nota[i] < 5 || nota[i]>10)
         {
-            cout << "gabim!\n";
+            cout << "gabim! Provo perseri\n";
             i--;
         }
     }
